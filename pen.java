@@ -2,7 +2,7 @@ class pen{
 	
 	String brand;
 	String color;
-	String country;
+	String madein;
 	double height;
 	double price;
 	
